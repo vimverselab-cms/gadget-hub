@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Power product image unavailable">
+  <defs>
+    <radialGradient id="pwg" cx="50%" cy="42%" r="55%">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pwl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="#0C0F17"/>
+  <rect width="800" height="600" fill="url(#pwg)"/>
+  <g stroke="#ffffff" stroke-opacity=".05">
+    <path d="M0 150h800M0 300h800M0 450h800M200 0v600M400 0v600M600 0v600"/>
+  </g>
+  <rect x="322" y="190" width="156" height="240" rx="26" fill="#111623" stroke="url(#pwl)" stroke-width="3"/>
+  <rect x="366" y="176" width="68" height="14" rx="7" fill="#22D3EE" fill-opacity=".55"/>
+  <path d="M408 236 380 288h18l-6 42 28-52h-18l6-42Z" fill="#22D3EE"/>
+  <g fill="#22D3EE" fill-opacity=".55">
+    <rect x="346" y="386" width="30" height="6" rx="3"/>
+    <rect x="384" y="386" width="30" height="6" rx="3"/>
+    <rect x="422" y="386" width="30" height="6" rx="3"/>
+  </g>
+  <text x="400" y="530" fill="#E8ECF4" font-family="'Space Grotesk',Inter,sans-serif" font-size="15" font-weight="600" letter-spacing="6" text-anchor="middle">VOLTEDGE</text>
+  <text x="400" y="552" fill="#7D8798" font-family="Inter,sans-serif" font-size="9" letter-spacing="3" text-anchor="middle">POWER</text>
+</svg>

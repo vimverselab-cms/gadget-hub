@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Smartwatch image unavailable">
+  <defs>
+    <radialGradient id="wg" cx="50%" cy="42%" r="55%">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="#0C0F17"/>
+  <rect width="800" height="600" fill="url(#wg)"/>
+  <g stroke="#ffffff" stroke-opacity=".05">
+    <path d="M0 150h800M0 300h800M0 450h800M200 0v600M400 0v600M600 0v600"/>
+  </g>
+  <path d="M352 128h96l10 82h-116Z" fill="#111623" stroke="#ffffff" stroke-opacity=".1"/>
+  <path d="M352 390h96l10 82h-116Z" fill="#111623" stroke="#ffffff" stroke-opacity=".1"/>
+  <rect x="332" y="196" width="136" height="208" rx="38" fill="#111623" stroke="url(#wl)" stroke-width="3"/>
+  <circle cx="400" cy="300" r="54" fill="none" stroke="#22D3EE" stroke-opacity=".45" stroke-width="2"/>
+  <path d="M400 266v34l22 14" fill="none" stroke="#22D3EE" stroke-width="3" stroke-linecap="round"/>
+  <text x="400" y="530" fill="#E8ECF4" font-family="'Space Grotesk',Inter,sans-serif" font-size="15" font-weight="600" letter-spacing="6" text-anchor="middle">VOLTEDGE</text>
+  <text x="400" y="552" fill="#7D8798" font-family="Inter,sans-serif" font-size="9" letter-spacing="3" text-anchor="middle">SMARTWATCH</text>
+</svg>

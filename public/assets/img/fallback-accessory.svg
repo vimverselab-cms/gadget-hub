@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Accessory image unavailable">
+  <defs>
+    <radialGradient id="acg" cx="50%" cy="42%" r="55%">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="acl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="#0C0F17"/>
+  <rect width="800" height="600" fill="url(#acg)"/>
+  <g stroke="#ffffff" stroke-opacity=".05">
+    <path d="M0 150h800M0 300h800M0 450h800M200 0v600M400 0v600M600 0v600"/>
+  </g>
+  <path d="M318 360c0-70 56-126 126-126s126 56 126 126" fill="none" stroke="url(#acl)" stroke-width="10" stroke-linecap="round"/>
+  <rect x="300" y="336" width="46" height="70" rx="12" fill="#111623" stroke="#22D3EE" stroke-width="2"/>
+  <rect x="414" y="336" width="46" height="70" rx="12" fill="#111623" stroke="#8B5CF6" stroke-width="2"/>
+  <path d="M354 371h62" stroke="#ffffff" stroke-opacity=".2" stroke-width="2" stroke-dasharray="3 7"/>
+  <text x="400" y="530" fill="#E8ECF4" font-family="'Space Grotesk',Inter,sans-serif" font-size="15" font-weight="600" letter-spacing="6" text-anchor="middle">VOLTEDGE</text>
+  <text x="400" y="552" fill="#7D8798" font-family="Inter,sans-serif" font-size="9" letter-spacing="3" text-anchor="middle">ACCESSORIES</text>
+</svg>

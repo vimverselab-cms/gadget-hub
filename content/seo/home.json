@@ -1,0 +1,79 @@
+{
+  "title": "VOLTEDGE — Phones, smartwatches, audio & power in Bangladesh",
+  "description": "Hand-picked smartphones, smartwatches, earbuds, power banks and smart home gadgets with official warranty. Cash on delivery in all 64 districts — order on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/11398246/pexels-photo-11398246.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "VOLTEDGE — Midnight tech, delivered.",
+    "description": "Phones, wearables, audio, power and smart home — officially warranted, cash on delivery, confirmed on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "VOLTEDGE — Midnight tech, delivered.",
+    "description": "Hand-picked gadgets, official warranty, cash on delivery across Bangladesh."
+  },
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "ElectronicsStore",
+      "name": "VOLTEDGE",
+      "description": "Bangladesh gadget store for smartphones, smartwatches, audio, power banks and smart home devices.",
+      "url": "https://voltedge.bd/",
+      "telephone": "+8801817807594",
+      "email": "hello@voltedge.bd",
+      "priceRange": "৳৳",
+      "currenciesAccepted": "BDT",
+      "paymentAccepted": "Cash on Delivery",
+      "areaServed": "Bangladesh",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Level 4, House 27, Road 11, Banani",
+        "addressLocality": "Dhaka",
+        "postalCode": "1213",
+        "addressCountry": "BD"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Saturday",
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+          ],
+          "opens": "10:00",
+          "closes": "21:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Friday",
+          "opens": "15:00",
+          "closes": "21:00"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "VOLTEDGE",
+      "url": "https://voltedge.bd/",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://voltedge.bd/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+  ],
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#07080D\">"
+  ]
+}

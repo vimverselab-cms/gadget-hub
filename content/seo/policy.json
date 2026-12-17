@@ -1,0 +1,37 @@
+{
+  "title": "Privacy, terms, refund & delivery policies | VOLTEDGE",
+  "description": "How VOLTEDGE handles your data, the terms of an order, the 7-day replacement and warranty policy, and delivery charges inside and outside Dhaka.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/25839644/pexels-photo-25839644.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Policies — VOLTEDGE",
+    "description": "Privacy, terms, refunds and delivery — written in plain language for Bangladesh gadget buyers.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "VOLTEDGE policies",
+    "description": "Privacy, terms, refund and delivery policies for VOLTEDGE.",
+    "inLanguage": "en-BD",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "VOLTEDGE",
+      "url": "https://voltedge.bd/"
+    }
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#07080D\">"
+  ]
+}

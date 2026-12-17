@@ -1,0 +1,26 @@
+{
+  "title": "Gadget details — VOLTEDGE",
+  "description": "Colours, storage, specs, warranty and delivery for every gadget at VOLTEDGE. Cash on delivery across Bangladesh.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/11398246/pexels-photo-11398246.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Gadget details — VOLTEDGE",
+    "description": "Choose your colour and storage, check the specs, order on WhatsApp.",
+    "type": "product"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#07080D\">"
+  ]
+}

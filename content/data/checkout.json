@@ -1,0 +1,348 @@
+{
+  "link1": {
+    "text": "Skip to checkout",
+    "href": "#checkout-main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Cash on delivery",
+  "text2": "· 7-day replacement · Nothing is charged online",
+  "image1": {
+    "src": "/assets/img/logo-mark.svg",
+    "alt": "",
+    "title": null,
+    "width": 40,
+    "height": 40,
+    "loading": "lazy"
+  },
+  "text3": "VOLTEDGE",
+  "text4": "Midnight tech · Dhaka",
+  "link2": {
+    "text": "Shop",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Phones",
+    "href": "/?category=Smartphone#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Wearables",
+    "href": "/?category=Smartwatch#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Audio",
+    "href": "/?category=Audio#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Deals",
+    "href": "/#deals",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Support",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text5": "Bag",
+  "text6": "0",
+  "link8": {
+    "text": "Continue shopping",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text7": "Your bag is empty",
+  "text8": "Add a phone, a watch or a pair of earbuds and the checkout will wake up.",
+  "link9": {
+    "text": "Browse the shop",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "Ask on WhatsApp",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text9": "Order sent to WhatsApp.",
+  "text10": "Press",
+  "text11": "send",
+  "text12": "in the WhatsApp chat we opened. We'll confirm stock and a delivery window — usually within ten minutes during shop hours.",
+  "text13": "Your bag has been cleared. The address is saved on this device for next time.",
+  "link11": {
+    "text": "Open WhatsApp again",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "link12": {
+    "text": "Continue shopping",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text14": "Order total",
+  "text15": "৳0",
+  "text16": "Delivery",
+  "text17": "৳0",
+  "text18": "Payment",
+  "text19": "Cash on delivery",
+  "text20": "অর্ডারটা হোয়াটসঅ্যাপে পাঠিয়ে দিন — বাকিটা আমরা দেখছি।",
+  "text21": "Almost yours",
+  "text22": "Checkout.",
+  "text23": "No account, no card, no advance. Confirm on WhatsApp and pay the rider.",
+  "text24": "Bag",
+  "text25": "Details",
+  "text26": "WhatsApp",
+  "text27": "1 · Delivery details",
+  "text28": "Saved address loaded",
+  "text29": "Clear saved address",
+  "text30": "We only use this to deliver your order. It is stored on this device so next time is faster.",
+  "text31": "Full name",
+  "text32": "Please enter your full name.",
+  "text33": "Mobile number",
+  "text34": "11 digits, we'll call before delivery.",
+  "text35": "Enter a valid BD number starting 01.",
+  "text36": "Full address",
+  "text37": "Add a little more detail so the rider can find you.",
+  "text38": "Area / thana",
+  "text39": "Which area or thana?",
+  "text40": "District",
+  "text41": "Select your district",
+  "text42": "Please choose a district.",
+  "text43": "Order note",
+  "text44": "(optional)",
+  "text45": "2 · Delivery zone",
+  "text46": "Inside Dhaka",
+  "text47": "24–48 hours",
+  "text48": "Outside Dhaka",
+  "text49": "3–5 working days",
+  "text50": "Cox's Bazar, Sylhet and Khulna city usually arrive next day after dispatch. Remote unions may take one extra day.",
+  "text51": "3 · Payment",
+  "text52": "Cash on Delivery",
+  "text53": "Check the seal, power the device on, then pay the rider. bKash or Nagad can be arranged before dispatch — ask on WhatsApp.",
+  "text54": "Only COD",
+  "text55": "Total payable (incl. delivery)",
+  "text56": "৳0",
+  "text57": "Confirm Order on WhatsApp",
+  "text58": "Opens WhatsApp with your order. Nothing is sent until you press send there.",
+  "text59": "Cash on delivery · 7-day replacement",
+  "text60": "Order summary",
+  "text61": "Edit bag",
+  "text62": "Nothing in the bag yet.",
+  "link13": {
+    "text": "Browse gadgets",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text63": "Subtotal",
+  "text64": "৳0",
+  "text65": "Delivery · Inside Dhaka",
+  "text66": "Total",
+  "text67": "৳0",
+  "text68": "Prices include VAT. Delivery is calculated from your selected zone. No hidden fees at the door.",
+  "text69": "VOLTEDGE will never ask for an OTP or advance payment on this order. If anyone does, stop and verify on",
+  "text70": "Offers land on WhatsApp first.",
+  "text71": "New stock, price drops and the occasional honest recommendation. No spam, no group adds.",
+  "link14": {
+    "text": "Get offers on WhatsApp",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "image2": {
+    "src": "/assets/img/logo.svg",
+    "alt": "VOLTEDGE",
+    "title": null,
+    "width": 180,
+    "height": 36,
+    "loading": "lazy"
+  },
+  "text72": "Midnight tech, delivered. A small Banani-based shop for phones, wearables, audio and smart home gear — tested, warranted and sent across all 64 districts.",
+  "text73": "Shop",
+  "link15": {
+    "text": "Smartphones",
+    "href": "/?category=Smartphone#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Smartwatches",
+    "href": "/?category=Smartwatch#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Earbuds & headphones",
+    "href": "/?category=Audio#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Power banks",
+    "href": "/?category=Power#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Chargers & cables",
+    "href": "/?category=Accessories#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Smart home",
+    "href": "/?category=Smart%20Home#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Flash deals",
+    "href": "/#deals",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text74": "Help",
+  "link22": {
+    "text": "How to order",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "link23": {
+    "text": "Inside Dhaka — ৳",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Outside Dhaka — ৳",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Warranty claim",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Replacement policy",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "FAQ",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Track my order",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text75": "Contact",
+  "text76": "WhatsApp",
+  "text77": "Phone",
+  "text78": "Email",
+  "text79": "Showroom",
+  "text80": "Hours",
+  "text81": "01",
+  "text82": "Pick your gadget",
+  "text83": "Choose colour and storage.",
+  "text84": "02",
+  "text85": "Send the order",
+  "text86": "Checkout opens WhatsApp with every detail filled in.",
+  "text87": "03",
+  "text88": "Confirm on chat",
+  "text89": "We check stock and give a delivery window.",
+  "text90": "04",
+  "text91": "Pay on delivery",
+  "text92": "Check the seal, then pay the rider.",
+  "text93": "2026",
+  "text94": "VOLTEDGE. All rights reserved.",
+  "link29": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Refund & return",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Delivery",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "Back to top",
+    "href": "#top",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text95": "Cash on delivery",
+  "text96": "bKash",
+  "text97": "Nagad",
+  "text98": "Card EMI",
+  "text99": "12-month warranty"
+}

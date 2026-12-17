@@ -1,0 +1,10 @@
+{
+  "siteName": "VOLTEDGE",
+  "titleTemplate": "%s · VOLTEDGE",
+  "defaultImage": "/og-default.png",
+  "defaultImageAlt": "VOLTEDGE",
+  "locale": "en_US",
+  "twitterSite": null,
+  "head": [],
+  "schema": null
+}
